@@ -1,0 +1,26 @@
+.main-container {
+  /* display: flex;
+  justify-content: center;
+  align-items: start; */
+  height: 50vh;
+  width: 60vw;
+  border: 2px solid black;
+  margin:auto;
+  margin-top: 20px;
+  /* padding-top: 80px; */
+
+}
+.input-container{
+  border: 2px solid red;
+}
+.input{
+width: 70%;
+height:30px;
+font-size: 1.5em;
+}
+.add-btn{
+  width: 20%;
+  height:30px;
+  font-size: 1.5em;
+
+}
