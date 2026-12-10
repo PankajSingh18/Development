@@ -1,9 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
 .main-container {
   /* display: flex;
   justify-content: center;
   align-items: start; */
-  height: 50vh;
-  width: 60vw;
+ min-height: 50vh;
+width: 60%;
+max-width: 800px;
   border: 2px solid black;
   margin:auto;
   margin-top: 20px;
@@ -12,15 +24,56 @@
 }
 .input-container{
   border: 2px solid red;
+  min-height: 60px;
+gap: 10px;
+padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
 }
 .input{
 width: 70%;
-height:30px;
-font-size: 1.5em;
+min-width: 0;
+height: 35px;
+font-size: 1rem;
 }
 .add-btn{
   width: 20%;
-  height:30px;
-  font-size: 1.5em;
+  min-height: 35px;
+font-size: 1rem;
 
+}
+.todos{
+  border: 1px solid green;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 60px;
+font-size: 1.2rem;
+padding: 10px;
+gap: 10px;
+ 
+}
+.sectionA{
+  /* border:2px solid red; */
+display: flex;
+width: 70%;
+display: flex;
+margin-left:40px ;
+gap:30px;
+
+}
+.sectionB{
+  width: 30%;
+  /* border:2px solid blue; */
+  height :100%;
+  display:flex;
+  align-items: center;
+  margin: 0;
+  justify-content: center;
+  gap:30px;
+}
+.checked{
+  text-decoration: line-through;
+  color: gray;
 }

@@ -36,6 +36,7 @@ let pr2 = new Promise((resolve, rejected) => {
 //   .catch((error) => {
 //     console.log(error);
 //   });
+
 //------------------------------------------------------------------
 // solution:  Reject ko ignore krega or fullfilled ko return krega
 

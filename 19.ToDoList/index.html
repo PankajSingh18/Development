@@ -1,34 +1,41 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>Todo App</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <div class="main-container">
-    <div class="input-container">
-    <input type="text" placeholder="Enter here" class="input">
-    <button class="add-btn">
-      Add
-    </button>
-  </div>
 
+    <div class="input-container">
+      <input type="text" placeholder="Enter here" class="input">
+      <button class="add-btn">Add</button>
+    </div>
 
     <div class="todo-list">
-        <div class="todos">
-          <div class="sectionA"> </div>
-          <div class="sectionB"></div>
 
+      <div class="todos">
+
+        <div class="sectionA">
+          <input id="checkBox" type="checkbox" class="checkbox">
+          <p>Cricket</p>
         </div>
+
+        <div class="sectionB">
+          <span class="up">↑</span>
+          <span class="delete">delete</span>
+          <span class="down">↓</span>
+        </div>
+
+      </div>
+
     </div>
+
   </div>
-
-
-
-
 
   <script src="script.js"></script>
 </body>

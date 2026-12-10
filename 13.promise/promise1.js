@@ -13,11 +13,12 @@ function kalmilneayega(res) {
 }
 
 console.log("Start");
-let x = kalmilneayega(true).then((data) => {
-  console.log(data);
-});
-x.catch((err) => {
-  console.log(err);
-});
+let x = kalmilneayega(true)
+  .then((data) => {
+    console.log(data);
+  })
+  .catch((err) => {
+    console.log(err);
+  });
 console.log(x);
 console.log("end");

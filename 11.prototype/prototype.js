@@ -50,3 +50,11 @@ console.log(arr.__proto__ == Array.prototype);
 // console.log(obj2.__proto__ == Object.prototype);
 
 // obj.geet();
+//--------------------------
+// Array.prototype.myFunction = function () {
+//   console.log("Hello from custom function");
+// };
+///----------------------
+// What is the use of Prototype in JavaScript?
+
+// "Prototype in JavaScript is used to achieve inheritance and code reusability. It allows objects to share properties and methods without creating separate copies for every object. It also helps JavaScript implement prototypal inheritance through the prototype chain."
