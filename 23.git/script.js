@@ -12,3 +12,12 @@
 //git diff
 //git reset
 //git restore
+
+//git checkout branch-name
+//branches ke beech me switch krne k liye
+
+//git branch main
+//git branch newBranch
+
+//branches delete
+//git branch -d newBranch
